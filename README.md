@@ -1,2 +1,2 @@
 # ByteBench
-Yet another agentic benchmark
+Yet another agentic AI benchmark.
